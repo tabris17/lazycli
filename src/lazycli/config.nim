@@ -206,7 +206,7 @@ macro readConfig*(key: string): untyped =
 proc findConfigFile*(filename: string): string {.inline.} =
   if filename.len == 0:
     for path in [
-      joinPath(getCurrentDir(), defaultConfigFile),
+      joinPath(getCurrentDir(), appName & "." & defaultConfigFile),
       joinPath(getHomeDir(), ".config", appName, defaultConfigFile)
     ]:
       if fileExists(path):

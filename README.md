@@ -113,10 +113,11 @@ Then press the configured hotkey (default is <kbd>F1</kbd>) to invoke lazycli. A
 
 ## Configuration
 
-Default configuration file locations:
+Default configuration file locations (searched in order, first found wins):
 
-- Linux/macOS: `~/.config/lazycli/config.toml`
-- Windows: `%USERPROFILE%\.config\lazycli\config.toml`
+1. `./lazycli.config.toml` — current working directory (project-local override)
+2. `~/.config/lazycli/config.toml` — user-level (Linux/macOS)
+3. `%USERPROFILE%\.config\lazycli\config.toml` — user-level (Windows)
 
 You can also run `lazycli config` to locate the configuration file path.
 

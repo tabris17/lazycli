@@ -113,10 +113,11 @@ lazycli config init
 
 ## 配置
 
-默认配置文件路径：
+默认配置文件路径（按顺序查找，优先使用第一个找到的）：
 
-- Linux/macOS：`~/.config/lazycli/config.toml`
-- Windows：`%USERPROFILE%\.config\lazycli\config.toml`
+1. `./lazycli.config.toml` — 当前工作目录（项目级覆盖）
+2. `~/.config/lazycli/config.toml` — 用户级（Linux/macOS）
+3. `%USERPROFILE%\.config\lazycli\config.toml` — 用户级（Windows）
 
 你也可以运行 `lazycli config` 来定位配置文件路径。
 
